@@ -55,6 +55,7 @@ Building AI apps shouldn't cost a fortune. This list helps developers, indie hac
 | **[AI21 Labs](https://studio.ai21.com/)** | Jamba Large, Mini | $10 credits | 3 months | ❌ No |
 | **[Fireworks AI](https://fireworks.ai/)** | Llama 3.1 405B, DeepSeek R1 | Limited free | Ongoing | ❌ No |
 | **[Together AI](https://api.together.xyz/)** | Llama 4, DeepSeek R1 | $5 signup | ~1 month | ⚠️ Yes |
+| **[CoderPlan](https://coderplan.ai)** | Claude 4, GPT-4.1, Gemini 2.5, DeepSeek R1 | ~$1.50 signup (~¥10) | Pay-per-use after credits | ❌ No |
 
 ---
 

@@ -47,6 +47,8 @@ Building AI apps shouldn't cost a fortune. This list helps developers, indie hac
 | **[SambaNova](https://cloud.sambanova.ai/)** | Llama 3.3 70B, Qwen 2.5 | 10-30 RPM | $5 credits + free tier | ❌ No |
 | **[Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/)** | Llama 3.2, Mistral 7B | N/A | 10K neurons/day | ❌ No |
 
+| **[OpenClaw AI](https://ai.trxenergy.vip)** | deepseek-r1, qwen3.6-27b, codellama-13b, llama3, llama2, openchat-7b, qwen2.5-1.5b | No hard limit | 50,000 sats/day/IP | ❌ No |
+
 ### Tier 2: Free Credits (Expire Eventually)
 
 | Provider | Best Models | Free Credits | Expiry | Card Required |
